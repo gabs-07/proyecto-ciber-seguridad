@@ -22,11 +22,11 @@ Ciclo completo de seguridad informática sobre un entorno de laboratorio **autor
 
 ---
 
-> ⚠️ **Aviso ético.** Todo el ejercicio se realizó dentro de un laboratorio virtual **local y autorizado**, en una red **solo-anfitrión (Host-Only) aislada**, sin tráfico hacia Internet ni hacia terceros. Metasploitable2 es una máquina deliberadamente vulnerable. **No uses estas herramientas contra ningún sistema que no sea tuyo o para el que no tengas autorización explícita.**
+>  **Aviso ético.** Todo el ejercicio se realizó dentro de un laboratorio virtual **local y autorizado**, en una red **solo-anfitrión (Host-Only) aislada**, sin tráfico hacia Internet ni hacia terceros. Metasploitable2 es una máquina deliberadamente vulnerable. **No uses estas herramientas contra ningún sistema que no sea tuyo o para el que no tengas autorización explícita.**
 
 ---
 
-## 🎯 Resumen
+##  Resumen
 
 Se evaluó la seguridad de un entorno autorizado recorriendo el ciclo completo:
 
@@ -34,7 +34,7 @@ Se evaluó la seguridad de un entorno autorizado recorriendo el ciclo completo:
 2. **Fase 2 — Detección (Azul):** despliegue de **Suricata** como IDS con reglas personalizadas; la cadena de ataque genera **11 alertas** correlacionadas con MITRE ATT&CK.
 3. **Fase 3 — Endurecimiento (Cierre):** controles de la función *Protect* (rotación de credenciales, firewall `iptables`, detención del servicio vulnerable) y verificación **antes/después** que demuestra el ataque **bloqueado**, más el marco de gobierno (NIST CSF / ISO 27001 / Zero Trust).
 
-## 🧱 Arquitectura del laboratorio
+##  Arquitectura del laboratorio
 
 | Activo | Sistema | IP | Rol |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Se evaluó la seguridad de un entorno autorizado recorriendo el ciclo completo:
 | Víctima | Metasploitable2 (Ubuntu 8.04) | `192.168.56.101` | Objetivo vulnerable |
 | Red | Adaptador solo-anfitrión (DHCP) | `192.168.56.0/24` | Segmento aislado |
 
-## 📁 Estructura del repositorio
+##  Estructura del repositorio
 
 ```
 .
@@ -56,7 +56,7 @@ Se evaluó la seguridad de un entorno autorizado recorriendo el ciclo completo:
 └── README.md
 ```
 
-## 📑 Reportes
+##  Reportes
 
 | Archivo | Contenido |
 |---|---|
@@ -67,7 +67,7 @@ Se evaluó la seguridad de un entorno autorizado recorriendo el ciclo completo:
 | `reportes/Fase0-1_Playbook.docx` | Playbook de montaje del laboratorio |
 | `reportes/Fase2_EquipoAzul.docx` · `Fase3_Gobierno_y_Cierre.docx` | Diseño y gobierno |
 
-## 🚀 Cómo correr la demostración en vivo
+##  Cómo correr la demostración en vivo
 
 Las herramientas se ejecutan en **Kali** (atacante) contra la víctima en `192.168.56.101`.
 
@@ -105,10 +105,7 @@ Si no tienes el laboratorio a la mano, abre `demo/demo_dashboard.html` en cualqu
 | T1059 Command & Scripting Interpreter | shell en 6200 | sid 1000002 | puerto 6200 filtrado |
 | T1078 Valid Accounts | `msfadmin` por defecto | `id returned root` (2100498) | credenciales rotadas |
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 Oracle VirtualBox · Kali Linux · Metasploitable2 · Nmap · Netcat · Suricata 8.0.8 · iptables · Python 3.
 
-## 🤖 Uso de Inteligencia Artificial
-
-Se utilizaron herramientas de IA como apoyo en la redacción y estructuración de los reportes, la organización de la documentación y la generación de las herramientas de demostración. La **ejecución técnica** (laboratorio, reconocimiento, explotación, configuración de Suricata, reglas y endurecimiento) se realizó sobre el entorno real del equipo; las evidencias provienen de esa ejecución, revisada y validada por el equipo.
