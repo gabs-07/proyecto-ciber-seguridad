@@ -1,5 +1,12 @@
 # Proyecto Integrador de Computer Security — 6CV1
 
+![Licencia](https://img.shields.io/badge/Licencia-MIT-informational)
+![Kali](https://img.shields.io/badge/Kali-Linux-557C94?logo=kalilinux&logoColor=white)
+![Suricata](https://img.shields.io/badge/IDS-Suricata%208.0.8-EF3B2D)
+![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-005B94)
+![NIST](https://img.shields.io/badge/NIST-CSF%20%7C%20800--61%20%7C%20800--207-0A3161)
+![Estado](https://img.shields.io/badge/Estado-Completo-success)
+
 **Instituto Politécnico Nacional · Escuela Superior de Cómputo (ESCOM)**
 Ingeniería en Sistemas Computacionales · Computer Security · Semestre 27/1
 
