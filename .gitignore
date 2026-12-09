@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporales / generados
+*.pdf
+pg-*.jpg
+page-*.jpg
+dash_preview.png
+web_preview.png
+/tmp/
+
+# Sistema
+.DS_Store
+Thumbs.db
